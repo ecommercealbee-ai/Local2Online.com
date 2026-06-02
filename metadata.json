@@ -1,0 +1,6 @@
+{
+  "name": "ApexEcom AI",
+  "description": "Premium AI-powered ecommerce management agency & high-converting lead generation platform for Amazon, Shopify, Flipkart, and Meesho sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
